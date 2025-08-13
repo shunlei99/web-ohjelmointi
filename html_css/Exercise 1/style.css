@@ -1,3 +1,14 @@
 p { 
-    background-color: red; 
+    color: #BD2300; 
+}
+
+h1   {color: blue ;}
+h2, h3   {color: #BD2300 ;}
+
+.list {
+    color : rgb(252, 119, 207)
+}
+
+#jatkuu {
+    color : red;
 }
