@@ -6,32 +6,37 @@
     width: 200px;
     height: 100px;
     background-color: red;
-    border-style : solid;
-    border-width : 7px;
     border-color : green;
   }
   
   .second-box-container {
     position: relative;
     left: 240px; /* push it right by box width + gap */
-    top: -114px; /* pull it up so it's in line with first box */
+    top: -143px; /* pull it up so it's in line with first box  -114px*/ 
     width: 200px;
     height: 100px;
     background-color: yellow;
-    border-style : solid;
-    border-width : 7px;
     border-color : red;
   }
   
   .third-box-container {
     position: relative;
     left: 480px; /* push it further right */
-    top: -228px; /* pull it up so it aligns */
+    top: -290px; /* pull it up so it aligns  -228px*/
     width: 200px;
     height: 100px;
     background-color: green;
-    border-style : solid;
-    border-width : 7px;
     border-color : yellow;
   }
-  
+
+
+.first-box-container ,
+.second-box-container,
+.third-box-container {
+    border-style : solid;
+    border-width : 9px;
+    text-transform: uppercase ;
+    text-align:center;
+    line-height: 20px;
+    padding-top: 30px ;
+  }
