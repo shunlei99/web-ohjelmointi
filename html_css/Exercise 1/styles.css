@@ -1,0 +1,37 @@
+
+  
+  .first-box-container {
+    position: relative;
+    left: 0; /* stays in default place */
+    width: 200px;
+    height: 100px;
+    background-color: red;
+    border-style : solid;
+    border-width : 7px;
+    border-color : green;
+  }
+  
+  .second-box-container {
+    position: relative;
+    left: 240px; /* push it right by box width + gap */
+    top: -114px; /* pull it up so it's in line with first box */
+    width: 200px;
+    height: 100px;
+    background-color: yellow;
+    border-style : solid;
+    border-width : 7px;
+    border-color : red;
+  }
+  
+  .third-box-container {
+    position: relative;
+    left: 480px; /* push it further right */
+    top: -228px; /* pull it up so it aligns */
+    width: 200px;
+    height: 100px;
+    background-color: green;
+    border-style : solid;
+    border-width : 7px;
+    border-color : yellow;
+  }
+  
