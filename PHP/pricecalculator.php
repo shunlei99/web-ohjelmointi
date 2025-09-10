@@ -16,16 +16,16 @@
     $discount_percentage = 15; // (integer)
     
     // 2. Calculations
-    $choice = $price_per_piece * $number_of_pieces;
-    $discount_eur = $choice * ($discount_percentage / 100);
-    $final_price = $choice - $discount_eur;
+    $total_price = $price_per_piece * $number_of_pieces;
+    $discount_eur = $total_price * ($discount_percentage / 100);
+    $final_price = $total_price - $discount_eur;
 
     // 3. Printing data to the browser
     echo "Product name: ", $product_name, "<br>";
     echo "Price per piece: ", number_format($price_per_piece, 2, ",", "."), " €<br>";
     echo "Number of pieces: ", $number_of_pieces, " kpl<br>";
     echo "------------------------------------<br>";
-    echo " Total price: ", number_format($choice, 2, ",", "."), " €<br>";
+    echo " Total price: ", number_format($total_price, 2, ",", "."), " €<br>";
     echo "Discount (", $discount_percentage, "%): ", number_format($discount_eur, 2, ",", "."), " €<br>";
     echo "------------------------------------<br>";
     echo " <b>Final price: ", number_format($final_price, 2, ",", "."), " €</b><br>";
