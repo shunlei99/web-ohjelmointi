@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h1>HTML lomakeharjoitus</h1>
+
+<form action="/test.php">
+  <label for="lemmikinNimi">Lemmikin nimi:</label><br>
+  <input type="text" id="fname" name="fname" value="Karvinen"><br>
+  <label for="lemmikinSyntymaaika">Lemmikin syntymaaika:</label><br>
+  <input type="date" id="birthday" name="birthday" value="04.01.1981"><br><br>
+
+  <p>Lemmikin elanlaji:</p>
+  <input type="radio" id="kissa" name="kissa" value="kissa" checked>
+  <label for="kissa">Kissa</label><br>
+  <input type="radio" id="koira" name="koira" value="koira">
+  <label for="koira">Koira</label><br>
+  <input type="radio" id="hamsteri" name="hamsteri" value="hamsteri">
+  <label for="hamsteri">Hamsteri</label><br>
+  <input type="radio" id="hamsteri" name="hamsteri" value="hamsteri">
+  <label for="hamsteri">Hamsteri</label><br>
+  <input type="radio" id="kaarme" name="kaarme" value="kaarme">
+  <label for="kaarme">Kaarme</label><br>
+
+  <p>Lemmikin lempiasiat:</p>
+  <input type="checkbox" id="nukkuminen" name="nukkuminen" value="nukkuminen" checked>
+  <label for="nukkuminen">Nukkuminen</label><br>
+  <input type="checkbox" id="ruoka" name="ruoka" value="ruoka" checked>
+  <label for="ruoka">Ruoka</label><br>
+  <input type="checkbox" id="leikkiminen" name="leikkiminen" value="leikkiminen">
+  <label for="leikkiminen">Leikkiminen</label><br>
+  <input type="checkbox" id="juokseminen" name="juokseminen" value="juokseminen">
+  <label for="juokseminen">Juokseminen</label><br>
+
+  <p>Lemmikin vari:</p>
+
+  <label for="favcolor">Valitse vari:</label>
+  <input type="color" id="favcolor" name="favcolor" value="#FFFF00">
+
+  <p>Lemmikin varusteet:</p>
+   <label for="equipment">Varusteet:</label>
+
+  <select id="equipment" name="equipments[]" multiple size="4">
+    <option value="panta" selected>Panta</option>
+    <option value="hihna" selected>Hihna</option>
+    <option value="kuljetuslaatikko">Kuljetuslaatikko</option>
+    <option value="lelut">Lelut</option>
+  </select><br>
+    <br>
+  <input type="submit" value="Laheta">
+  <input type="reset" value="Resetoi">
+</form> 
+
+<!-- <p>If you click the "Submit" button, the form-data will be sent to a page called "/action_page.php".</p> -->
+
+</body>
+</html>
