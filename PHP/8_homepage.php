@@ -10,12 +10,6 @@
             color: white;
         }
         
-      /* Add the rest of the formatting yourself here */
-         /* Active link highlighting */
-        nav ul li.active a {
-            background-color: #007bff;
-            color: white;
-        }
 
         /* Add the rest of the formatting yourself here */
 
@@ -53,11 +47,6 @@
             color: white;
         }
 
-        /* Active link highlighting */
-        nav ul li.active a {
-            background-color: #007bff;
-            color: white;
-        }
     </style>
 </head>
 <body>

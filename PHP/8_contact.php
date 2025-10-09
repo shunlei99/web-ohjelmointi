@@ -47,11 +47,6 @@
             color: white;
         }
 
-        /* Active link highlighting */
-        nav ul li.active a {
-            background-color: #007bff;
-            color: white;
-        }
     </style>
 </head>
 
