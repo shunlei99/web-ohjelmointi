@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>First JavaScript page</title>
+</head>
+<body>
+    <h1>Welcome!</h1>
+    <p id="greetings"></p>
+
+    <script>
+        // Create variables
+        const firstname = "Shun"; // replace with your name
+        const age = 29;           // replace with your age
+
+        // Calculate birth year
+        const currentYear = new Date().getFullYear();
+        const birthyear = currentYear - age;
+
+        // Find the HTML element and write greeting
+        const greetingElement = document.getElementById("greetings");
+        greetingElement.textContent = `Hi ${firstname}, you were born in ${birthyear}.`;
+    </script>
+</body>
+</html>
