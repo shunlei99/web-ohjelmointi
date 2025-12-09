@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Conditional statements and loops</title>
+</head>
+<body>
+    <h1>Task 2</h1>
+    <h2>Number list:</h2>
+    <ul id="number-list"></ul>
+
+    <script>
+        // If statement
+        const temperature = -1;
+
+        if (temperature < 0) {
+            console.log("Freeze!");
+        } else if (temperature <= 20) {
+            console.log("Suitable outdoor weather.");
+        } else {
+            console.log("Hell!");
+        }
+
+        // For loop
+        const numberList = document.getElementById("number-list");
+
+        for (let i = 1; i <= 10; i++) {
+            const li = document.createElement("li"); // create new <li> element
+            li.textContent = `Number ${i}`;          // set text
+            numberList.appendChild(li);              // add to <ul>
+        }
+    </script>
+</body>
+</html>
