@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Task 5 - Car Object</title>
+</head>
+<body>
+
+    <h1>Car Details</h1>
+
+    <div class="car-info" id="carDetails"></div>
+
+    <script>
+        // Create car object
+        const car = {
+            make: "Honda",
+            model: "Fit",
+            year: 2025,
+            running: false,
+
+            start: function () {
+                this.running = true;
+                console.log("The car started");
+            }
+        };
+
+        // Start the car
+        car.start();
+
+        // Print car details 
+        const output = document.getElementById("carDetails");
+        output.innerHTML = `
+            <p><strong>Make:</strong> ${car.make}</p>
+            <p><strong>Model:</strong> ${car.model}</p>
+            <p><strong>Year:</strong> ${car.year}</p>
+            <p><strong>Running:</strong> ${car.running}</p>
+        `;
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+    <meta charset="UTF-8">
+    <title>Simple calculator</title>
+    <style>
+        body { font-family: sans-serif; padding: 20px; }
+        input { padding: 5px; margin: 5px; }
+        button { padding: 5px 10px; cursor: pointer; }
+        #result { font-weight: bold; font-size: 1.2em; color: green; }
+    </style>
+</head>
+<body>
+
+    <h1>Adder</h1>
+    <p>Enter two numbers, and I'll add them together.</p>
+
+    <label>Number 1:</label>
+    <input type="number" id="number1" placeholder="Enter 1st number">
+    <br>
+
+    <label>Number 2:</label>
+    <input type="number" id="number2" placeholder="Enter 2nd number">
+    <br>
+
+    <button onclick="calculateSum()">Calculate sum</button>
+
+    <p>Result: <span id="result">-</span></p>
+
+    <script>
+        function calculateSum() {
+            // Get the values from the input fields
+            const num1 = Number(document.getElementById("number1").value);
+            const num2 = Number(document.getElementById("number2").value);
+
+            // Calculate the sum
+            const sum = num1 + num2;
+
+            // Display the sum 
+            document.getElementById("result").textContent = sum;
+        }
+    </script>
+
+</body>
+</html>
